@@ -4105,7 +4105,7 @@ ul.books-items li.book-item {
   border: 2px solid #ff6a00;
   border-radius: 10px;
   padding: 20px;
-  margin-top: 100px;
+  margin-top: 20px;
   margin-bottom: 5px;
   box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
 }
@@ -4356,7 +4356,7 @@ ul.books-items li.book-item {
   padding: 50px 0; /* Add padding inside the section */
   text-align: center;
   border-radius: 10px;
-  margin-top: 20px; /* Space below the announcement banner above it */
+  margin-top: 20px; /* Space below the video section above it */
   margin-bottom: 5px; /* Add spacing below the section */
   box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2); /* Optional shadow for better visibility */
 }
